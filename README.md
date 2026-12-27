@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://jvpazlu.github.io"><img src="https://img.shields.io/badge/Site-0b0b0b?style=for-the-badge&logo=googlechrome&logoColor=8b80f9" alt="Site"></a>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-vitor-pazinato-lucas/"><img src="https://img.shields.io/badge/LinkedIn-0b0b0b?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:joaopzl.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-0b0b0b?style=for-the-badge&logo=gmail&logoColor=8b80f9" alt="E-mail"></a>
+  <a href="https://jvpazlu.github.io"><img src="assets/site.svg" alt="Site"></a>
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-vitor-pazinato-lucas/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:joaopzl.dev@gmail.com"><img src="assets/email.svg" alt="E-mail"></a>
 </p>
 
 ## Sobre
